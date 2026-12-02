@@ -2,17 +2,9 @@
   <h2>About Me</h2>
   <h3>Hi there &nbsp;<img src="https://media.giphy.com/media/hvRJCLFzcasrR4ia7z/giphy.gif" width="20"> </h3>
 
-I'm Aria Gomes, a Full-Stack Developer from Ottawa, Canada.
+I'm Aria Gomes, a Full-Stack Developer from 🇨🇦<br>
 I like to make various things on my off time. you will find them here 😄 
 <br> </br>
-<div dir="auto" align="left" style="vertical-align: top">
-<h2>🔸Contact Me🔸</h2>
-
-💬 Ask me or connect with me on <b>LinkedIn</b> or <b>Mail</b>.
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-%23fff.svg?style=for-the-badge&logo=LinkedIn&logoColor=blue)](https://www.linkedin.com/in/aria-gomes/)
-[![Mail](https://img.shields.io/badge/Mail-2C2C2C?style=for-the-badge&logo=protonmail&logoColor=white)](mailto:ag@ariagomes.com)
-</div>
 
 <div dir="auto" align="left">
     <h2><img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"> Badges <img src="https://media.giphy.com/media/iY8CRBdQXODJSCERIr/giphy.gif" width="30"></h2>
